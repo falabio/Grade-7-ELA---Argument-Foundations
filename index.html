@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foundations of Argument - Grade 7</title>
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #1a1a1a;
+            --claim-color: #ffff00; /* Yellow */
+            --evidence-color: #90ee90; /* Green */
+            --accent-color: #0056b3;
+            --font-main: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: #f4f4f4;
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .slide {
+            background-color: var(--bg-color);
+            width: 90%;
+            max-width: 1000px;
+            min-height: 600px;
+            margin: 20px 0;
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            display: none;
+            border: 2px solid #ddd;
+        }
+
+        .slide.active {
+            display: block;
+        }
+
+        h1 {
+            color: var(--accent-color);
+            font-size: 3rem;
+            border-bottom: 4px solid var(--accent-color);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: #333;
+        }
+
+        p, li {
+            font-size: 1.8rem;
+            line-height: 1.6;
+        }
+
+        .claim-highlight {
+            background-color: var(--claim-color);
+            padding: 2px 8px;
+            font-weight: bold;
+            border: 1px solid #ccc;
+        }
+
+        .evidence-highlight {
+            background-color: var(--evidence-color);
+            padding: 2px 8px;
+            font-weight: bold;
+            border: 1px solid #ccc;
+        }
+
+        .nav-container {
+            position: sticky;
+            bottom: 20px;
+            background: rgba(255,255,255,0.9);
+            padding: 10px 20px;
+            border-radius: 50px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            display: flex;
+            gap: 20px;
+            z-index: 100;
+        }
+
+        button {
+            font-size: 1.2rem;
+            padding: 10px 25px;
+            cursor: pointer;
+            background-color: var(--accent-color);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #003d7a;
+        }
+
+        .timer-display {
+            font-weight: bold;
+            color: #d9534f;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .example-box {
+            border: 3px dashed #666;
+            padding: 20px;
+            margin-top: 20px;
+            background-color: #fafafa;
+        }
+
+        .col-container {
+            display: flex;
+            gap: 40px;
+        }
+
+        .col {
+            flex: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Slide 1: Title -->
+    <div class="slide active" id="slide1">
+        <h1>Foundations of Argument</h1>
+        <h2>Grade 7 ELA</h2>
+        <p>Today's Goal: Learn how to build a strong point using facts.</p>
+        <div class="example-box">
+            <p><strong>Time:</strong> 60 Minutes</p>
+            <p><strong>Objective:</strong> Identify claims and evidence in short texts.</p>
+        </div>
+    </div>
+
+    <!-- Slide 2: Vocabulary (10 Mins) -->
+    <div class="slide" id="slide2">
+        <div class="timer-display">Introduction (10 Minutes)</div>
+        <h1>Word Wall</h1>
+        <ul>
+            <li><strong>Perspective:</strong> The way you see something. It is your point of view.</li>
+            <li><strong>Claim:</strong> A statement that says something is true. It is what you want others to believe.</li>
+            <li><strong>Evidence:</strong> Facts or information that prove your claim is right.</li>
+        </ul>
+    </div>
+
+    <!-- Slide 3: Fact vs Opinion -->
+    <div class="slide" id="slide3">
+        <h1>Fact vs. Opinion</h1>
+        <div class="col-container">
+            <div class="col">
+                <h2>Fact</h2>
+                <p>Something that can be proven true or false.</p>
+                <div class="example-box" style="border-color: green;">
+                    <p>"The school day starts at 8:00 AM."</p>
+                </div>
+            </div>
+            <div class="col">
+                <h2>Opinion</h2>
+                <p>A feeling or belief. It cannot be proven.</p>
+                <div class="example-box" style="border-color: red;">
+                    <p>"School starts way too early."</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide 4: Color Coding (5 Mins) -->
+    <div class="slide" id="slide4">
+        <div class="timer-display">The System (5 Minutes)</div>
+        <h1>Our Strategy</h1>
+        <p>To win an argument, you need a clear structure. We will use colors to see the parts of an argument:</p>
+        <div style="margin-top: 40px;">
+            <p class="claim-highlight">Yellow = The Claim (Your main point)</p>
+            <p class="evidence-highlight">Green = The Evidence (Your proof/facts)</p>
+        </div>
+    </div>
+
+    <!-- Slide 5: Guided Practice - Plain (20 Mins) -->
+    <div class="slide" id="slide5">
+        <div class="timer-display">Guided Practice (20 Minutes)</div>
+        <h1>Article: TikTok in School?</h1>
+        <p>Read the text below with your teacher:</p>
+        <div class="example-box">
+            <p>Many students think schools should allow phones during lunch. Using social media like TikTok can help kids relax after a hard test. Experts say that taking a short break helps the brain focus better later in the day. Also, 70% of students say they feel less stressed when they can check their messages at lunch.</p>
+        </div>
+    </div>
+
+    <!-- Slide 6: Guided Practice - Coded -->
+    <div class="slide" id="slide6">
+        <h1>Model: How to Code</h1>
+        <p>Look at how we find the parts:</p>
+        <div class="example-box">
+            <p>
+                <span class="claim-highlight">Schools should allow phones during lunch.</span> 
+                Using social media like TikTok can help kids relax after a hard test. 
+                <span class="evidence-highlight">Experts say that taking a short break helps the brain focus better later.</span> 
+                <span class="evidence-highlight">70% of students say they feel less stressed when they check messages.</span>
+            </p>
+        </div>
+        <p><strong>Why?</strong> The yellow part is the opinion we want to prove. The green parts are facts and expert words.</p>
+    </div>
+
+    <!-- Slide 7: Independent Practice (20 Mins) -->
+    <div class="slide" id="slide7">
+        <div class="timer-display">Group Work (20 Minutes)</div>
+        <h1>Your Turn: Late Start Times</h1>
+        <p>Read the text. Find the claim and the evidence with your partner.</p>
+        <div class="example-box">
+            <p>Middle schools should start at 10:00 AM instead of 8:00 AM. Doctors say that teenagers need nine hours of sleep to stay healthy. In schools that start later, student grades went up by 10%. Most kids find it hard to wake up early when it is still dark outside.</p>
+        </div>
+    </div>
+
+    <!-- Slide 8: Independent Practice - Prompt -->
+    <div class="slide" id="slide8">
+        <h1>Task Instructions</h1>
+        <ol>
+            <li>Talk to your partner: What is the author trying to prove?</li>
+            <li>Write down one <span class="claim-highlight">Claim</span> on your paper.</li>
+            <li>Write down two pieces of <span class="evidence-highlight">Evidence</span>.</li>
+            <li>Be ready to share!</li>
+        </ol>
+    </div>
+
+    <!-- Slide 9: Wrap Up (5 Mins) -->
+    <div class="slide" id="slide9">
+        <div class="timer-display">Wrap-Up (5 Minutes)</div>
+        <h1>Exit Reflection</h1>
+        <p>Think about these questions:</p>
+        <ul>
+            <li>Why do we need <span class="evidence-highlight">Evidence</span>?</li>
+            <li>Can an argument work with only <span class="claim-highlight">Claims</span>?</li>
+        </ul>
+        <div class="example-box">
+            <p><strong>Remember:</strong> A claim without evidence is just an opinion. Facts make your argument strong!</p>
+        </div>
+    </div>
+
+    <div class="nav-container">
+        <button onclick="changeSlide(-1)">Previous</button>
+        <button onclick="changeSlide(1)">Next</button>
+    </div>
+
+    <script>
+        let currentSlide = 1;
+        const totalSlides = 9;
+
+        function changeSlide(direction) {
+            const nextSlide = currentSlide + direction;
+            
+            if (nextSlide >= 1 && nextSlide <= totalSlides) {
+                document.getElementById('slide' + currentSlide).classList.remove('active');
+                document.getElementById('slide' + nextSlide).classList.add('active');
+                currentSlide = nextSlide;
+                window.scrollTo(0,0);
+            }
+        }
+
+        // Support for arrow keys
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight') changeSlide(1);
+            if (e.key === 'ArrowLeft') changeSlide(-1);
+        });
+    </script>
+</body>
+</html>
